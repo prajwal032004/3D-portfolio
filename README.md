@@ -2,8 +2,6 @@
 
 The portfolio of **Pavan Kalyan R**, an MCA graduate in Bangalore: projects, experience and résumé, beside a 3D garage built from a real die-cast collection.
 
-![Pavan Kalyan's portfolio](public/og/home.jpg)
-
 ## What's on the site
 
 - **Home:** an opening portrait, a wall of twelve 3D showrooms, projects, experience and skills. The loading screen is a Mustang whose headlights switch the name on.
