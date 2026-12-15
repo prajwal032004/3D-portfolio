@@ -1,0 +1,6 @@
+{
+  "redirects": [{ "source": "/drive", "destination": "/garage/#drive", "permanent": true }, { "source": "/drive/", "destination": "/garage/#drive", "permanent": true }],
+  "headers": [
+    { "source": "/(models|cars|projects)/(.*)\\.(glb|webp)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=86400" }] }
+  ]
+}
