@@ -26,9 +26,9 @@ npm run build    # writes the finished site to out/
 
 ## Deploy
 
-**Vercel:** import the repository and deploy. The live address is picked up for link previews, canonical links and the sitemap.
+The site runs on Vercel at https://pavan3dwebsite.vercel.app.
 
-**Any other host:** set the address, build, then upload `out/`.
+For another domain, change `siteUrl` in `data/profile.ts`, or set the address when building and upload `out/`:
 
 ```bash
 NEXT_PUBLIC_SITE_URL=https://your-domain.com npm run build

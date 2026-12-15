@@ -2,6 +2,7 @@
   "name": "pavan-kalyan-3d",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://pavan3dwebsite.vercel.app",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Prajwal A B (https://github.com/prajwal032004)",
   "scripts": {
